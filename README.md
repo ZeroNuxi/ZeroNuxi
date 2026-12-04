@@ -74,17 +74,20 @@ Building lightweight, offline-first Windows native utilities, local AI agent wor
 
 ---
 
-## More Projects Across Web, AI & Cross-Platform Systems
+## More Public Projects
 
 | Category | Project | Stack | Focus |
 | :--- | :--- | :--- | :--- |
 | **Local AI GUI** | [Llama.cpp-runner](https://github.com/ZeroNuxi/Llama.cpp-runner) | C# 13, WPF, WebView2, Kestrel | Local LLM (`llama.cpp`), diffusion (`SwarmUI`), and voice (`VoiceStudio`) controller on Windows |
 | **CLI & Tray Tool** | [FreeTokens](https://github.com/ZeroNuxi/FreeTokens) | Go, Shell | Cross-platform session timers and token budget tracker in tray and terminal |
-| **Systems Utility** | [wsl_tray_manager](https://github.com/ZeroNuxi/wsl_tray_manager) | Rust | Lightweight native system tray manager for WSL distributions |
 | **Browser Diagnostics** | [NetPulse](https://github.com/ZeroNuxi/NetPulse) | JavaScript (Chrome MV3), PowerShell | Cellular 5G/LTE gateway RF telemetry and gaming latency benchmark suite |
-| **Full-Stack Commerce** | [ZeroNux-Store-v2](https://github.com/ZeroNuxi/ZeroNux-Store-v2) · [DarkSales](https://github.com/ZeroNuxi/DarkSales) · [ZaraCargo](https://github.com/ZeroNuxi/ZaraCargo) | Next.js, React 19, TypeScript, Supabase | Multi-tenant storefronts, PWA dashboards, EN/AR RTL localization, Turnstile & RLS hardening |
-| **Enterprise Web** | [GulfGroup](https://github.com/ZeroNuxi/GulfGroup) · [SidraEng](https://github.com/ZeroNuxi/SidraEng) · [AinZara-Nextjs](https://github.com/ZeroNuxi/AinZara-Nextjs) · [andimaraqmia](https://github.com/ZeroNuxi/andimaraqmia) | TypeScript, Next.js, Tailwind CSS | Production business portals, logistics tracking, and responsive bilingual sites |
-| **Gaming Companion** | [ChessSense](https://github.com/ZeroNuxi/ChessSense) / [ChessSenseV2](https://github.com/ZeroNuxi/ChessSenseV2) | C#, TypeScript, WebSockets | Hardware-accelerated board telemetry and Stockfish NNUE evaluation tooling |
+
+### Additional Capabilities (Private & Client Systems)
+
+Beyond public open-source releases, I build and ship private/client software in:
+- **Systems Utilities (Rust / Go / C#):** Lightweight native tray controllers, WSL environment managers, and background resource monitors.
+- **Full-Stack Commerce & Enterprise Portals (Next.js / React 19 / TypeScript / Supabase):** Multi-tenant e-commerce storefronts, cargo & logistics dashboards, PWA apps, RLS-hardened Postgres backends, Turnstile protection, and full EN/AR RTL localization.
+- **Real-Time Telemetry & Engine Tooling (C# / TypeScript / WebSockets):** Hardware-accelerated overlays, live game/sensor telemetry bridges, and local engine integrations.
 
 ---
 
