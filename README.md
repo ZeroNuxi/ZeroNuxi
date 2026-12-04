@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/ZeroNuxi/ZeroNuxi/51dac6a/assets/hero-banner.svg" alt="ZeroNuxi - Creator of ZerroDevs" width="100%"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZeroNuxi/ZeroNuxi/6e60d68/assets/hero-banner.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZeroNuxi/ZeroNuxi/6e60d68/assets/hero-banner-light.svg"/>
+    <img src="https://raw.githubusercontent.com/ZeroNuxi/ZeroNuxi/6e60d68/assets/hero-banner.svg" alt="ZeroNuxi - Creator of ZerroDevs" width="100%"/>
+  </picture>
 </div>
 
 <br/>
@@ -9,12 +13,17 @@
   <a href="https://github.com/ZerroDevs"><img src="https://img.shields.io/badge/Org-ZerroDevs-10B981?style=for-the-badge&logo=windows&logoColor=white" alt="ZerroDevs"/></a>
   <a href="https://github.com/ZerroDevs/CryoTray/releases/latest"><img src="https://img.shields.io/github/v/release/ZerroDevs/CryoTray?label=CryoTray&style=for-the-badge&color=0EA5E9" alt="CryoTray"/></a>
   <a href="https://github.com/ZerroDevs/CryoUtils/releases/latest"><img src="https://img.shields.io/github/v/release/ZerroDevs/CryoUtils?label=CryoUtils&style=for-the-badge&color=8B5CF6" alt="CryoUtils"/></a>
+  <a href="mailto:usamau32o@gmail.com"><img src="https://img.shields.io/badge/Contact-Email-F59E0B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/ZeroNuxi/ZeroNuxi/51dac6a/assets/cryo-architecture.svg" alt="ZerroDevs Offline-First Native Suite Architecture" width="100%"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZeroNuxi/ZeroNuxi/6e60d68/assets/cryo-architecture.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZeroNuxi/ZeroNuxi/6e60d68/assets/cryo-architecture-light.svg"/>
+    <img src="https://raw.githubusercontent.com/ZeroNuxi/ZeroNuxi/6e60d68/assets/cryo-architecture.svg" alt="ZerroDevs Offline-First Native Suite Architecture" width="100%"/>
+  </picture>
 </div>
 
 ---
@@ -28,7 +37,8 @@
       <p><b>Native Windows Hardware Monitor &amp; CPU Cooling Utility</b></p>
       <p>Tracks CPU, GPU, and storage temperatures directly from a 32&times;32 dual-row taskbar tray badge. Includes eight cooling power profiles (<code>Eco</code>, <code>Work</code>, etc.), GPU board-power limits, download-completion power timers, and zero background telemetry.</p>
       <img src="https://img.shields.io/badge/C%23-.NET%2010%20WPF-512BD4?style=flat-square" alt="C# .NET 10 WPF"/>
-      <img src="https://img.shields.io/badge/Arch-HWND__MESSAGE%20%2B%20Win32-0284C7?style=flat-square" alt="Win32"/>
+      <img src="https://img.shields.io/github/v/release/ZerroDevs/CryoTray?style=flat-square&color=0EA5E9" alt="Release"/>
+      <img src="https://img.shields.io/github/downloads/ZerroDevs/CryoTray/total?style=flat-square&color=10B981" alt="Downloads"/>
       <img src="https://img.shields.io/github/stars/ZerroDevs/CryoTray?style=flat-square&color=F59E0B" alt="Stars"/>
     </td>
     <td width="50%" valign="top">
@@ -36,7 +46,8 @@
       <p><b>Lightweight Capture, OCR &amp; Utility Suite (3.4 MB Lite)</b></p>
       <p>Standard-user tray utility unifying screenshot capture, annotations, local Windows OCR, MP4/GIF recording, instant replay, Explorer right-click file actions, PDF/media jobs, color studio, and clipboard history in one native binary.</p>
       <img src="https://img.shields.io/badge/C%23-.NET%2010%20WPF-512BD4?style=flat-square" alt="C# .NET 10 WPF"/>
-      <img src="https://img.shields.io/badge/UI-Offline--First%20%26%20RTL-10B981?style=flat-square" alt="Offline-First"/>
+      <img src="https://img.shields.io/github/v/release/ZerroDevs/CryoUtils?style=flat-square&color=0EA5E9" alt="Release"/>
+      <img src="https://img.shields.io/github/downloads/ZerroDevs/CryoUtils/total?style=flat-square&color=10B981" alt="Downloads"/>
       <img src="https://img.shields.io/github/stars/ZerroDevs/CryoUtils?style=flat-square&color=F59E0B" alt="Stars"/>
     </td>
   </tr>
@@ -64,15 +75,18 @@
       <p><b>Windows Optimization &amp; Deep Uninstallation Workbench</b></p>
       <p>Built around a cryptographic diff-snapshot &amp; rollback engine capturing exact registry and service states before edits, paired with process/handle telemetry (<code>GetPerformanceInfo</code>), 3-tier leftover quarantine, and <code>0 MB</code> idle RAM exit.</p>
       <img src="https://img.shields.io/badge/C%23-.NET%2010%20WPF-512BD4?style=flat-square" alt="C# .NET 10 WPF"/>
-      <img src="https://img.shields.io/badge/Safety-SHA--256%20Snapshots-22C55E?style=flat-square" alt="Safety"/>
+      <img src="https://img.shields.io/github/v/release/ZerroDevs/CryoTweaks?style=flat-square&color=0EA5E9" alt="Release"/>
+      <img src="https://img.shields.io/github/downloads/ZerroDevs/CryoTweaks/total?style=flat-square&color=10B981" alt="Downloads"/>
       <img src="https://img.shields.io/github/stars/ZerroDevs/CryoTweaks?style=flat-square&color=F59E0B" alt="Stars"/>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/ZerroDevs/CryoFile">CryoFile</a> &amp; <a href="https://github.com/ZeroNuxi/CryoHub">CryoHub</a></h3>
-      <p><b>Memory Tuning &amp; Cryo Ecosystem Launcher</b></p>
-      <p><b>CryoFile</b> manages virtual memory, page file sizing, memory tweaks, and NVMe/SSD wear health. <b>CryoHub</b> unifies updates, launch control, and shared configuration across the Cryo-Family suite.</p>
+      <h3><a href="https://github.com/ZerroDevs/CryoFile">CryoFile</a></h3>
+      <p><b>Virtual Memory Tuning &amp; NVMe/SSD Wear Diagnostics</b></p>
+      <p>Manages Windows virtual memory, custom pagefile sizing, memory trim schedules, and NVMe/SSD SMART wear-health telemetry in a zero-bloat native WPF console.</p>
       <img src="https://img.shields.io/badge/C%23-.NET%2010%20WPF-512BD4?style=flat-square" alt="C# .NET 10 WPF"/>
-      <img src="https://img.shields.io/badge/Storage-NVMe%20%26%20Pagefile-6366F1?style=flat-square" alt="Storage"/>
+      <img src="https://img.shields.io/github/v/release/ZerroDevs/CryoFile?style=flat-square&color=0EA5E9" alt="Release"/>
+      <img src="https://img.shields.io/github/downloads/ZerroDevs/CryoFile/total?style=flat-square&color=10B981" alt="Downloads"/>
+      <img src="https://img.shields.io/github/stars/ZerroDevs/CryoFile?style=flat-square&color=F59E0B" alt="Stars"/>
     </td>
   </tr>
 </table>
@@ -99,7 +113,21 @@ Beyond public releases, I architect and deliver private production systems in:
 ## Engineering Telemetry & Tech Stack
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/ZeroNuxi/ZeroNuxi/51dac6a/assets/stats-dashboard.svg" alt="ZeroNuxi Engineering Proficiency & Stack Metrics" width="100%"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZeroNuxi/ZeroNuxi/6e60d68/assets/stats-dashboard.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZeroNuxi/ZeroNuxi/6e60d68/assets/stats-dashboard-light.svg"/>
+    <img src="https://raw.githubusercontent.com/ZeroNuxi/ZeroNuxi/6e60d68/assets/stats-dashboard.svg" alt="ZeroNuxi Engineering Proficiency & Live GitHub Telemetry" width="100%"/>
+  </picture>
+</div>
+
+<br/>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZeroNuxi/ZeroNuxi/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZeroNuxi/ZeroNuxi/output/github-contribution-grid-snake.svg"/>
+    <img src="https://raw.githubusercontent.com/ZeroNuxi/ZeroNuxi/output/github-contribution-grid-snake-dark.svg" alt="ZeroNuxi Contribution Snake" width="100%"/>
+  </picture>
 </div>
 
 <br/>
@@ -135,6 +163,12 @@ Beyond public releases, I architect and deliver private production systems in:
 
 <div align="center">
 
-**Built under [ZerroDevs](https://github.com/ZerroDevs) &middot; Open to native Windows tooling, local AI systems &amp; full-stack engineering.**
+<a href="https://github.com/ZerroDevs"><img src="https://img.shields.io/badge/Explore-ZerroDevs_Suite-10B981?style=flat-square&logo=github" alt="Explore ZerroDevs"/></a>
+<a href="https://github.com/ZerroDevs/CryoTray/releases"><img src="https://img.shields.io/badge/Downloads-CryoTray_Releases-0EA5E9?style=flat-square&logo=windows" alt="CryoTray Releases"/></a>
+<a href="mailto:usamau32o@gmail.com"><img src="https://img.shields.io/badge/Say_Hello-usamau32o%40gmail.com-2B88D8?style=flat-square&logo=gmail&logoColor=white" alt="Email ZeroNuxi"/></a>
+
+<br/><br/>
+
+**Built under [ZerroDevs](https://github.com/ZerroDevs) &#183; Open to native Windows tooling, local AI systems &amp; full-stack engineering.**
 
 </div>
