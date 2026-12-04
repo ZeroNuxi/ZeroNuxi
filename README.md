@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero-banner.svg" alt="ZeroNuxi - Creator of ZerroDevs" width="100%"/>
+  <img src="https://raw.githubusercontent.com/ZeroNuxi/ZeroNuxi/51dac6a/assets/hero-banner.svg" alt="ZeroNuxi - Creator of ZerroDevs" width="100%"/>
 </div>
 
 <br/>
@@ -14,7 +14,7 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/cryo-architecture.svg" alt="ZerroDevs Offline-First Native Suite Architecture" width="100%"/>
+  <img src="https://raw.githubusercontent.com/ZeroNuxi/ZeroNuxi/51dac6a/assets/cryo-architecture.svg" alt="ZerroDevs Offline-First Native Suite Architecture" width="100%"/>
 </div>
 
 ---
@@ -99,7 +99,7 @@ Beyond public releases, I architect and deliver private production systems in:
 ## Engineering Telemetry & Tech Stack
 
 <div align="center">
-  <img src="./assets/stats-dashboard.svg" alt="ZeroNuxi Engineering Proficiency & Stack Metrics" width="100%"/>
+  <img src="https://raw.githubusercontent.com/ZeroNuxi/ZeroNuxi/51dac6a/assets/stats-dashboard.svg" alt="ZeroNuxi Engineering Proficiency & Stack Metrics" width="100%"/>
 </div>
 
 <br/>
