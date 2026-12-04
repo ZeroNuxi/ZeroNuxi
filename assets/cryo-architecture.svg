@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 148" width="100%" role="img" aria-label="ZerroDevs Native Suite Signal Flow">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 148" width="880" height="148" role="img" aria-label="ZerroDevs Native Suite Signal Flow">
   <rect x="1" y="1" width="878" height="146" rx="10" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
   <text x="20" y="26" fill="#8B949E" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">
-    ZERRODEVS ARCHITECTURE &middot; OFFLINE-FIRST NATIVE SUITE
+    ZERRODEVS ARCHITECTURE &#183; OFFLINE-FIRST NATIVE SUITE
   </text>
 
   <!-- Connecting Bus Lines -->
@@ -23,7 +23,7 @@
     </circle>
     <text x="24" y="22" fill="#F0F6FC" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="13" font-weight="700">1. CryoTray</text>
     <text x="14" y="42" fill="#8B949E" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="10.5">Thermal &amp; Cooling</text>
-    <text x="14" y="61" fill="#4FC3F7" font-family="ui-monospace, Consolas, monospace" font-size="10">32x32 Tray &middot; Eco/Work</text>
+    <text x="14" y="61" fill="#4FC3F7" font-family="ui-monospace, Consolas, monospace" font-size="10">32x32 Tray &#183; Eco/Work</text>
   </g>
 
   <!-- Node 2: CryoUtils -->
@@ -34,7 +34,7 @@
     </circle>
     <text x="24" y="22" fill="#F0F6FC" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="13" font-weight="700">2. CryoUtils</text>
     <text x="14" y="42" fill="#8B949E" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="10.5">Capture &amp; OCR Studio</text>
-    <text x="14" y="61" fill="#10B981" font-family="ui-monospace, Consolas, monospace" font-size="10">3.4 MB Lite &middot; MP4/GIF</text>
+    <text x="14" y="61" fill="#10B981" font-family="ui-monospace, Consolas, monospace" font-size="10">3.4 MB Lite &#183; MP4/GIF</text>
   </g>
 
   <!-- Node 3: AgentsHub -->
@@ -45,7 +45,7 @@
     </circle>
     <text x="24" y="22" fill="#F0F6FC" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="13" font-weight="700">3. AgentsHub</text>
     <text x="14" y="42" fill="#8B949E" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="10.5">AI Control Plane</text>
-    <text x="14" y="61" fill="#C084FC" font-family="ui-monospace, Consolas, monospace" font-size="10">ConPTY &middot; MCP &middot; Bun</text>
+    <text x="14" y="61" fill="#C084FC" font-family="ui-monospace, Consolas, monospace" font-size="10">ConPTY &#183; MCP &#183; Bun</text>
   </g>
 
   <!-- Node 4: CryoNet -->
@@ -56,7 +56,7 @@
     </circle>
     <text x="24" y="22" fill="#F0F6FC" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="13" font-weight="700">CryoNet</text>
     <text x="14" y="42" fill="#8B949E" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="10.5">QoS &amp; Firewall</text>
-    <text x="14" y="61" fill="#22D3EE" font-family="ui-monospace, Consolas, monospace" font-size="10">NetQoS &middot; WinDivert</text>
+    <text x="14" y="61" fill="#22D3EE" font-family="ui-monospace, Consolas, monospace" font-size="10">NetQoS &#183; WinDivert</text>
   </g>
 
   <!-- Node 5: CryoTweaks -->

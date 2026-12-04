@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 210" width="100%" role="img" aria-label="ZeroNuxi - ZerroDevs Systems Engineer Banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 210" width="880" height="210" role="img" aria-label="ZeroNuxi - ZerroDevs Systems Engineer Banner">
   <defs>
     <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0B0F17"/>
@@ -72,14 +72,14 @@
     </text>
 
     <text x="150" y="102" fill="#CBD5E1" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500">
-      Systems Engineer &middot; Native Windows Architect &middot; Local AI &amp; Full-Stack Builder
+      Systems Engineer &#183; Native Windows Architect &#183; Local AI &amp; Full-Stack Builder
     </text>
 
     <!-- Animated Command Prompt Strip -->
     <rect x="150" y="119" width="680" height="30" rx="6" fill="#090D16" stroke="#1E293B" stroke-width="1"/>
     <text x="164" y="138" fill="#4FC3F7" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">&gt;</text>
     <text x="178" y="138" fill="#94A3B8" font-family="ui-monospace, Consolas, monospace" font-size="12">
-      C# .NET 10 WPF &middot; Win32 P/Invoke &middot; TypeScript / Next.js &middot; Go &middot; MCP Agents
+      C# .NET 10 WPF &#183; Win32 P/Invoke &#183; TypeScript / Next.js &#183; Go &#183; MCP Agents
     </text>
     <rect x="752" y="127" width="8" height="14" rx="1" fill="#4FC3F7">
       <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
