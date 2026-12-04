@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 210" width="100%" role="img" aria-label="ZeroNuxi - ZerroDevs Systems Engineer Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0F17"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0A1320"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2B88D8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#4FC3F7" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="waveGrad1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2B88D8" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#4FC3F7" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.15"/>
+    </linearGradient>
+    <pattern id="gridPat" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1E293B" stroke-width="0.7" opacity="0.55"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="876" height="206" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="2" y="2" width="876" height="206" rx="12" fill="url(#bgGrad)"/>
+    <rect x="2" y="2" width="876" height="206" fill="url(#gridPat)"/>
+
+    <!-- Ambient Animated Telemetry Waveforms -->
+    <path d="M0,158 Q110,120 220,152 T440,145 T660,156 T880,140" fill="none" stroke="url(#waveGrad1)" stroke-width="2">
+      <animate attributeName="d" dur="6s" repeatCount="indefinite"
+        values="M0,158 Q110,120 220,152 T440,145 T660,156 T880,140;
+                M0,145 Q110,175 220,140 T440,162 T660,136 T880,155;
+                M0,158 Q110,120 220,152 T440,145 T660,156 T880,140"/>
+    </path>
+    <path d="M0,172 Q140,192 280,166 T560,178 T880,164" fill="none" stroke="#2B88D8" stroke-opacity="0.32" stroke-width="1.4">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="M0,172 Q140,192 280,166 T560,178 T880,164;
+                M0,164 Q140,144 280,176 T560,154 T880,174;
+                M0,172 Q140,192 280,166 T560,178 T880,164"/>
+    </path>
+
+    <!-- Animated Cryo Emblem (Left) -->
+    <g transform="translate(82, 102)">
+      <circle r="44" fill="#0F172A" stroke="#1E3A5F" stroke-width="1.5"/>
+      <circle r="38" fill="none" stroke="#4FC3F7" stroke-width="1.5" stroke-dasharray="14 8 4 8" opacity="0.8">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="29" fill="none" stroke="#2B88D8" stroke-width="1" stroke-dasharray="6 10" opacity="0.65">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="12s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Cryo Hexagon Core -->
+      <polygon points="0,-18 16,-9 16,9 0,18 -16,9 -16,-9" fill="#162844" stroke="#4FC3F7" stroke-width="2">
+        <animate attributeName="opacity" values="0.78;1;0.78" dur="3s" repeatCount="indefinite"/>
+      </polygon>
+      <circle r="4.5" fill="#4FC3F7">
+        <animate attributeName="r" values="3.5;5.5;3.5" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Main Identity Typography -->
+    <text x="150" y="72" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="0.5">
+      ZeroNuxi
+    </text>
+    <rect x="336" y="47" width="112" height="24" rx="12" fill="#172554" stroke="#2B88D8" stroke-width="1"/>
+    <circle cx="352" cy="59" r="3.5" fill="#22C55E">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="363" y="63" fill="#93C5FD" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="11.5" font-weight="700">
+      ZerroDevs
+    </text>
+
+    <text x="150" y="102" fill="#CBD5E1" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500">
+      Systems Engineer &middot; Native Windows Architect &middot; Local AI &amp; Full-Stack Builder
+    </text>
+
+    <!-- Animated Command Prompt Strip -->
+    <rect x="150" y="119" width="680" height="30" rx="6" fill="#090D16" stroke="#1E293B" stroke-width="1"/>
+    <text x="164" y="138" fill="#4FC3F7" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">&gt;</text>
+    <text x="178" y="138" fill="#94A3B8" font-family="ui-monospace, Consolas, monospace" font-size="12">
+      C# .NET 10 WPF &middot; Win32 P/Invoke &middot; TypeScript / Next.js &middot; Go &middot; MCP Agents
+    </text>
+    <rect x="752" y="127" width="8" height="14" rx="1" fill="#4FC3F7">
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Top Scanning Accent Line -->
+    <rect x="-220" y="2" width="220" height="2.2" fill="url(#accentLine)">
+      <animate attributeName="x" from="-220" to="880" dur="4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="2" y="2" width="876" height="206" rx="12" fill="none" stroke="#1E3A5F" stroke-width="1.2"/>
+</svg>

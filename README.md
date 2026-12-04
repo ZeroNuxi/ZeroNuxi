@@ -1,15 +1,20 @@
 <div align="center">
+  <img src="./assets/hero-banner.svg" alt="ZeroNuxi - Creator of ZerroDevs" width="100%"/>
+</div>
 
-# ZeroNuxi
+<br/>
 
-**Systems Engineer · Windows Desktop Architect · Creator of [ZerroDevs](https://github.com/ZerroDevs)**
+<div align="center">
+  <a href="https://github.com/ZeroNuxi"><img src="https://img.shields.io/github/followers/ZeroNuxi?label=Followers&style=for-the-badge&logo=github&color=2B88D8" alt="Followers"/></a>
+  <a href="https://github.com/ZerroDevs"><img src="https://img.shields.io/badge/Org-ZerroDevs-10B981?style=for-the-badge&logo=windows&logoColor=white" alt="ZerroDevs"/></a>
+  <a href="https://github.com/ZerroDevs/CryoTray/releases/latest"><img src="https://img.shields.io/github/v/release/ZerroDevs/CryoTray?label=CryoTray&style=for-the-badge&color=0EA5E9" alt="CryoTray"/></a>
+  <a href="https://github.com/ZerroDevs/CryoUtils/releases/latest"><img src="https://img.shields.io/github/v/release/ZerroDevs/CryoUtils?label=CryoUtils&style=for-the-badge&color=8B5CF6" alt="CryoUtils"/></a>
+</div>
 
-Building lightweight, offline-first Windows native utilities, local AI agent workstations, and full-stack TypeScript web platforms.
+<br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-ZeroNuxi-181717?style=for-the-badge&logo=github)](https://github.com/ZeroNuxi)
-[![Organization](https://img.shields.io/badge/Org-ZerroDevs-2B88D8?style=for-the-badge&logo=windows)](https://github.com/ZerroDevs)
-[![Platform](https://img.shields.io/badge/Focus-.NET%2010%20WPF%20%7C%20TypeScript%20%7C%20Local%20AI-0EA5E9?style=for-the-badge)](#tech-stack)
-
+<div align="center">
+  <img src="./assets/cryo-architecture.svg" alt="ZerroDevs Offline-First Native Suite Architecture" width="100%"/>
 </div>
 
 ---
@@ -21,51 +26,51 @@ Building lightweight, offline-first Windows native utilities, local AI agent wor
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ZerroDevs/CryoTray">1. CryoTray</a></h3>
       <p><b>Native Windows Hardware Monitor &amp; CPU Cooling Utility</b></p>
-      <p>Keeps CPU, GPU, and storage temperatures visible from a 32&times;32 dual-row system tray badge without leaving heavy monitoring windows open. Features eight custom processor cooling profiles, GPU power limits, download-completion power timers, and zero background telemetry.</p>
+      <p>Tracks CPU, GPU, and storage temperatures directly from a 32&times;32 dual-row taskbar tray badge. Includes eight cooling power profiles (<code>Eco</code>, <code>Work</code>, etc.), GPU board-power limits, download-completion power timers, and zero background telemetry.</p>
       <img src="https://img.shields.io/badge/C%23-.NET%2010%20WPF-512BD4?style=flat-square" alt="C# .NET 10 WPF"/>
       <img src="https://img.shields.io/badge/Arch-HWND__MESSAGE%20%2B%20Win32-0284C7?style=flat-square" alt="Win32"/>
-      <img src="https://img.shields.io/github/stars/ZerroDevs/CryoTray?style=flat-square" alt="Stars"/>
+      <img src="https://img.shields.io/github/stars/ZerroDevs/CryoTray?style=flat-square&color=F59E0B" alt="Stars"/>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ZerroDevs/CryoUtils">2. CryoUtils</a></h3>
-      <p><b>Ultra-Lightweight Desktop Utility &amp; Capture Suite (3.4 MB Lite)</b></p>
-      <p>All-in-one standard-user tray companion combining region/window capture, annotations, local Windows OCR, MP4/GIF recording, instant replay, Explorer right-click file actions, PDF/media jobs, color studio, and clipboard history in one native binary.</p>
+      <p><b>Lightweight Capture, OCR &amp; Utility Suite (3.4 MB Lite)</b></p>
+      <p>Standard-user tray utility unifying screenshot capture, annotations, local Windows OCR, MP4/GIF recording, instant replay, Explorer right-click file actions, PDF/media jobs, color studio, and clipboard history in one native binary.</p>
       <img src="https://img.shields.io/badge/C%23-.NET%2010%20WPF-512BD4?style=flat-square" alt="C# .NET 10 WPF"/>
-      <img src="https://img.shields.io/badge/Design-Offline--First%20%26%20RTL-10B981?style=flat-square" alt="Offline-First"/>
-      <img src="https://img.shields.io/github/stars/ZerroDevs/CryoUtils?style=flat-square" alt="Stars"/>
+      <img src="https://img.shields.io/badge/UI-Offline--First%20%26%20RTL-10B981?style=flat-square" alt="Offline-First"/>
+      <img src="https://img.shields.io/github/stars/ZerroDevs/CryoUtils?style=flat-square&color=F59E0B" alt="Stars"/>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ZerroDevs/AgentsHub-Desktop">3. AgentsHub-Desktop</a></h3>
       <p><b>Unified Windows Control Plane for AI Coding Agents</b></p>
-      <p>Orchestrates Claude Code, Antigravity, headless CLI runners, and offscreen web models inside a single workspace with native Windows pseudoconsole (ConPTY) streams, isolated credential profiles, MCP server management, a Bun/TypeScript sidecar, and integrated Git tooling.</p>
+      <p>Coordinates Claude Code, Antigravity, headless CLI runners, and offscreen web models inside a single workspace with native Windows pseudoconsole (<code>ConPTY</code>) streams, isolated credential profiles, MCP server management, a Bun/TypeScript sidecar, and integrated Git tooling.</p>
       <img src="https://img.shields.io/badge/C%23%20%2B%20TypeScript-Bun%20Sidecar-F59E0B?style=flat-square" alt="C# + TypeScript"/>
       <img src="https://img.shields.io/badge/AI-ConPTY%20%2B%20MCP-8B5CF6?style=flat-square" alt="ConPTY + MCP"/>
-      <img src="https://img.shields.io/github/stars/ZerroDevs/AgentsHub-Desktop?style=flat-square" alt="Stars"/>
+      <img src="https://img.shields.io/github/stars/ZerroDevs/AgentsHub-Desktop?style=flat-square&color=F59E0B" alt="Stars"/>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ZerroDevs/CryoNet">CryoNet</a></h3>
       <p><b>Offline Windows Network Monitor, Firewall &amp; Traffic Shaper</b></p>
-      <p>Real-time per-app socket monitor, Windows Firewall &amp; NetQoS DSCP shaping profiles, 5-minute Game Analyzer, multi-hop Visual Traceroute, hosts/DNS-leak defense, Wi-Fi spectrum recommender, PC Hotspot with WoL, Emergency Kill-Switch, and Phone Web Skin.</p>
+      <p>Per-app socket monitor, Firewall &amp; NetQoS DSCP shaping presets, 5-minute Game Analyzer, Visual Traceroute, hosts/DNS-leak defense, Wi-Fi spectrum recommender, PC Hotspot with WoL, Emergency Freeze Kill-Switch, and Phone Web Skin.</p>
       <img src="https://img.shields.io/badge/C%23-.NET%2010%20WPF-512BD4?style=flat-square" alt="C# .NET 10 WPF"/>
       <img src="https://img.shields.io/badge/Net-QoS%20%2B%20WinDivert%20%2B%20WFP-06B6D4?style=flat-square" alt="NetQoS"/>
-      <img src="https://img.shields.io/github/stars/ZerroDevs/CryoNet?style=flat-square" alt="Stars"/>
+      <img src="https://img.shields.io/github/stars/ZerroDevs/CryoNet?style=flat-square&color=F59E0B" alt="Stars"/>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ZerroDevs/CryoTweaks">CryoTweaks</a></h3>
       <p><b>Windows Optimization &amp; Deep Uninstallation Workbench</b></p>
-      <p>Built around a cryptographic diff-snapshot &amp; rollback engine capturing exact registry and service states before edits, paired with process/handle telemetry (`GetPerformanceInfo`), 3-tier leftover quarantine, and zero-resident memory exit (`0 MB` when closed).</p>
+      <p>Built around a cryptographic diff-snapshot &amp; rollback engine capturing exact registry and service states before edits, paired with process/handle telemetry (<code>GetPerformanceInfo</code>), 3-tier leftover quarantine, and <code>0 MB</code> idle RAM exit.</p>
       <img src="https://img.shields.io/badge/C%23-.NET%2010%20WPF-512BD4?style=flat-square" alt="C# .NET 10 WPF"/>
       <img src="https://img.shields.io/badge/Safety-SHA--256%20Snapshots-22C55E?style=flat-square" alt="Safety"/>
-      <img src="https://img.shields.io/github/stars/ZerroDevs/CryoTweaks?style=flat-square" alt="Stars"/>
+      <img src="https://img.shields.io/github/stars/ZerroDevs/CryoTweaks?style=flat-square&color=F59E0B" alt="Stars"/>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ZerroDevs/CryoFile">CryoFile</a> &amp; <a href="https://github.com/ZeroNuxi/CryoHub">CryoHub</a></h3>
       <p><b>Memory Tuning &amp; Cryo Ecosystem Launcher</b></p>
-      <p><b>CryoFile</b> handles virtual memory, page file sizing, memory tweaks, and NVMe/SSD wear monitoring. <b>CryoHub</b> unifies updates, launch state, and tooling across the Cryo-Family desktop suite.</p>
+      <p><b>CryoFile</b> manages virtual memory, page file sizing, memory tweaks, and NVMe/SSD wear health. <b>CryoHub</b> unifies updates, launch control, and shared configuration across the Cryo-Family suite.</p>
       <img src="https://img.shields.io/badge/C%23-.NET%2010%20WPF-512BD4?style=flat-square" alt="C# .NET 10 WPF"/>
       <img src="https://img.shields.io/badge/Storage-NVMe%20%26%20Pagefile-6366F1?style=flat-square" alt="Storage"/>
     </td>
@@ -84,17 +89,22 @@ Building lightweight, offline-first Windows native utilities, local AI agent wor
 
 ### Additional Capabilities (Private & Client Systems)
 
-Beyond public open-source releases, I build and ship private/client software in:
-- **Systems Utilities (Rust / Go / C#):** Lightweight native tray controllers, WSL environment managers, and background resource monitors.
-- **Full-Stack Commerce & Enterprise Portals (Next.js / React 19 / TypeScript / Supabase):** Multi-tenant e-commerce storefronts, cargo & logistics dashboards, PWA apps, RLS-hardened Postgres backends, Turnstile protection, and full EN/AR RTL localization.
-- **Real-Time Telemetry & Engine Tooling (C# / TypeScript / WebSockets):** Hardware-accelerated overlays, live game/sensor telemetry bridges, and local engine integrations.
+Beyond public releases, I architect and deliver private production systems in:
+- **Systems Utilities (`Rust` / `Go` / `C#`):** Lightweight native tray controllers, WSL distribution managers, and background resource monitors.
+- **Full-Stack Commerce & Enterprise Portals (`Next.js` / `React 19` / `TypeScript` / `Supabase`):** Multi-tenant storefronts, cargo & logistics dashboards, PWA apps, RLS-hardened Postgres schemas, Turnstile security, and bilingual EN/AR (`RTL`) interfaces.
+- **Real-Time Telemetry & Engine Tooling (`C#` / `TypeScript` / `WebSockets`):** Hardware-accelerated overlays, live sensor/match telemetry pipelines, and local engine integrations.
 
 ---
 
-## Tech Stack & Engineering Depth
+## Engineering Telemetry & Tech Stack
 
-### Languages & Runtimes
-<p>
+<div align="center">
+  <img src="./assets/stats-dashboard.svg" alt="ZeroNuxi Engineering Proficiency & Stack Metrics" width="100%"/>
+</div>
+
+<br/>
+
+<div align="center">
   <img src="https://img.shields.io/badge/C%23-.NET%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#"/>
   <img src="https://img.shields.io/badge/TypeScript-5.x-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/JavaScript-ES2024-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
@@ -103,36 +113,27 @@ Beyond public open-source releases, I build and ship private/client software in:
   <img src="https://img.shields.io/badge/Python-Automation-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/C-Systems-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C"/>
   <img src="https://img.shields.io/badge/PowerShell-Tooling-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell"/>
-</p>
-
-### Desktop, Web & Infrastructure
-<p>
-  <img src="https://img.shields.io/badge/WPF-XAML%20%2B%20Win32%20P%2FInvoke-0078D7?style=flat-square" alt="WPF"/>
+  <img src="https://img.shields.io/badge/WPF-XAML%20%2B%20Win32-0078D7?style=flat-square" alt="WPF"/>
   <img src="https://img.shields.io/badge/Next.js-React%2019-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
-  <img src="https://img.shields.io/badge/Bun-Sidecar%20Engine-FBF0DF?style=flat-square&logo=bun&logoColor=black" alt="Bun"/>
-  <img src="https://img.shields.io/badge/Supabase-Postgres%20%2B%20RLS-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase"/>
-  <img src="https://img.shields.io/badge/Inno%20Setup-Full%20%26%20Lite%20CI-10B981?style=flat-square" alt="Inno Setup"/>
-  <img src="https://img.shields.io/badge/llama.cpp-Local%20Inference-8B5CF6?style=flat-square" alt="llama.cpp"/>
-</p>
+  <img src="https://img.shields.io/badge/Bun-Sidecar-FBF0DF?style=flat-square&logo=bun&logoColor=black" alt="Bun"/>
+  <img src="https://img.shields.io/badge/Supabase-Postgres%20RLS-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase"/>
+  <img src="https://img.shields.io/badge/llama.cpp-Local%20AI-8B5CF6?style=flat-square" alt="llama.cpp"/>
+</div>
 
-### How I Build & Use AI in Production
+<br/>
 
-I focus on shipping fast, maintainable software with small memory and disk footprints rather than bloated Electron wrappers:
+<details>
+<summary><b>How I Architect Software &amp; Orchestrate AI Agents</b> (click to expand)</summary>
 
-- **Native Windows Engineering:** Deep experience with `HWND_MESSAGE` tray sinks, headless Win32 P/Invoke (`SetProcessWorkingSetSizeEx`, `WinVerifyTrust`, `SHGetFileInfoW`, IP Helper sockets), compacting GC memory optimization, Windows Firewall/NetQoS policy automation, and Full/Lite Inno Setup CI pipelines with SHA-256 rollback verification.
-- **Bilingual UI Craft:** Full English and Arabic (`RTL`) localization parity across desktop and web interfaces, strict contrast accessibility, and zero unnecessary background clutter.
-- **Orchestrated AI Workflow:** Rather than relying on single-shot prompts, I build and run multi-agent coding pipelines via **[AgentsHub-Desktop](https://github.com/ZerroDevs/AgentsHub-Desktop)** and local inference stacks via **[Llama.cpp-runner](https://github.com/ZeroNuxi/Llama.cpp-runner)** — combining specialized `MCP` toolchains, isolated sandboxes, persistent session-continuity specs, automated regression suites (`dotnet test`, `Vitest`), and human architecture gates before any code ships.
+- **Native Windows Systems Craft:** `HWND_MESSAGE` tray sinks, Win32 P/Invoke (`SetProcessWorkingSetSizeEx`, `WinVerifyTrust`, `SHGetFileInfoW`, IP Helper APIs), adaptive compacting GC memory management, Windows Firewall/NetQoS policy orchestration, and Full/Lite Inno Setup CI pipelines with SHA-256 verification and rollback backups.
+- **UI & Localization Precision:** Clean custom XAML controls, dark/light palettes, accessible contrast, and strict English/Arabic (`RTL`) localization parity across desktop and web builds.
+- **Multi-Agent AI Workflow:** Built custom tooling (**[AgentsHub-Desktop](https://github.com/ZerroDevs/AgentsHub-Desktop)** + **[Llama.cpp-runner](https://github.com/ZeroNuxi/Llama.cpp-runner)**) to coordinate `MCP` servers, isolated sandboxes, persistent session-continuity docs, automated test gates (`dotnet test`, `Vitest`), and human architectural reviews.
+
+</details>
 
 ---
 
 <div align="center">
-
-<p>
-  <a href="https://github.com/ZeroNuxi?tab=followers"><img src="https://img.shields.io/github/followers/ZeroNuxi?label=Followers&style=for-the-badge&logo=github&color=2B88D8" alt="ZeroNuxi Followers"/></a>
-  <a href="https://github.com/ZerroDevs"><img src="https://img.shields.io/badge/ZerroDevs-Explore%20Suite-10B981?style=for-the-badge&logo=windows&logoColor=white" alt="ZerroDevs"/></a>
-  <a href="https://github.com/ZerroDevs/CryoTray/releases/latest"><img src="https://img.shields.io/github/v/release/ZerroDevs/CryoTray?label=CryoTray&style=for-the-badge&color=0EA5E9" alt="CryoTray Latest"/></a>
-  <a href="https://github.com/ZerroDevs/CryoUtils/releases/latest"><img src="https://img.shields.io/github/v/release/ZerroDevs/CryoUtils?label=CryoUtils&style=for-the-badge&color=8B5CF6" alt="CryoUtils Latest"/></a>
-</p>
 
 **Built under [ZerroDevs](https://github.com/ZerroDevs) &middot; Open to native Windows tooling, local AI systems &amp; full-stack engineering.**
 

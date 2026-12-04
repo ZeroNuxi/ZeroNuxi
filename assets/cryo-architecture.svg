@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 148" width="100%" role="img" aria-label="ZerroDevs Native Suite Signal Flow">
+  <rect x="1" y="1" width="878" height="146" rx="10" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+  <text x="20" y="26" fill="#8B949E" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">
+    ZERRODEVS ARCHITECTURE &middot; OFFLINE-FIRST NATIVE SUITE
+  </text>
+
+  <!-- Connecting Bus Lines -->
+  <line x1="90" y1="84" x2="790" y2="84" stroke="#1E293B" stroke-width="2.5"/>
+  <circle r="4" cy="84" fill="#4FC3F7">
+    <animate attributeName="cx" values="90;790" dur="3.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="3.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="3.5" cy="84" fill="#10B981">
+    <animate attributeName="cx" values="790;90" dur="4.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="4.2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Node 1: CryoTray -->
+  <g transform="translate(20, 46)">
+    <rect width="154" height="78" rx="8" fill="#141A24" stroke="#2B88D8" stroke-width="1.3"/>
+    <circle cx="14" cy="18" r="4" fill="#22C55E">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="24" y="22" fill="#F0F6FC" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="13" font-weight="700">1. CryoTray</text>
+    <text x="14" y="42" fill="#8B949E" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="10.5">Thermal &amp; Cooling</text>
+    <text x="14" y="61" fill="#4FC3F7" font-family="ui-monospace, Consolas, monospace" font-size="10">32x32 Tray &middot; Eco/Work</text>
+  </g>
+
+  <!-- Node 2: CryoUtils -->
+  <g transform="translate(192, 46)">
+    <rect width="154" height="78" rx="8" fill="#141A24" stroke="#30363D" stroke-width="1.3"/>
+    <circle cx="14" cy="18" r="4" fill="#22C55E">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.3s" repeatCount="indefinite"/>
+    </circle>
+    <text x="24" y="22" fill="#F0F6FC" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="13" font-weight="700">2. CryoUtils</text>
+    <text x="14" y="42" fill="#8B949E" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="10.5">Capture &amp; OCR Studio</text>
+    <text x="14" y="61" fill="#10B981" font-family="ui-monospace, Consolas, monospace" font-size="10">3.4 MB Lite &middot; MP4/GIF</text>
+  </g>
+
+  <!-- Node 3: AgentsHub -->
+  <g transform="translate(364, 46)">
+    <rect width="154" height="78" rx="8" fill="#141A24" stroke="#8B5CF6" stroke-width="1.3"/>
+    <circle cx="14" cy="18" r="4" fill="#A855F7">
+      <animate attributeName="opacity" values="1;0.35;1" dur="1.7s" repeatCount="indefinite"/>
+    </circle>
+    <text x="24" y="22" fill="#F0F6FC" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="13" font-weight="700">3. AgentsHub</text>
+    <text x="14" y="42" fill="#8B949E" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="10.5">AI Control Plane</text>
+    <text x="14" y="61" fill="#C084FC" font-family="ui-monospace, Consolas, monospace" font-size="10">ConPTY &middot; MCP &middot; Bun</text>
+  </g>
+
+  <!-- Node 4: CryoNet -->
+  <g transform="translate(536, 46)">
+    <rect width="154" height="78" rx="8" fill="#141A24" stroke="#06B6D4" stroke-width="1.3"/>
+    <circle cx="14" cy="18" r="4" fill="#06B6D4">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.1s" repeatCount="indefinite"/>
+    </circle>
+    <text x="24" y="22" fill="#F0F6FC" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="13" font-weight="700">CryoNet</text>
+    <text x="14" y="42" fill="#8B949E" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="10.5">QoS &amp; Firewall</text>
+    <text x="14" y="61" fill="#22D3EE" font-family="ui-monospace, Consolas, monospace" font-size="10">NetQoS &middot; WinDivert</text>
+  </g>
+
+  <!-- Node 5: CryoTweaks -->
+  <g transform="translate(708, 46)">
+    <rect width="152" height="78" rx="8" fill="#141A24" stroke="#30363D" stroke-width="1.3"/>
+    <circle cx="14" cy="18" r="4" fill="#F59E0B">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="24" y="22" fill="#F0F6FC" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="13" font-weight="700">CryoTweaks</text>
+    <text x="14" y="42" fill="#8B949E" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="10.5">OS Diff &amp; Clean</text>
+    <text x="14" y="61" fill="#FBBF24" font-family="ui-monospace, Consolas, monospace" font-size="10">SHA-256 Snapshots</text>
+  </g>
+</svg>
