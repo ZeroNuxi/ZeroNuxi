@@ -1,69 +1,113 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 190" width="880" height="190" role="img" aria-label="ZeroNuxi Engineering Proficiency &amp; Stack Metrics">
-  <rect x="1" y="1" width="878" height="188" rx="10" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 218" width="880" height="218" role="img" aria-label="ZeroNuxi Engineering Proficiency &amp; Live GitHub Telemetry (dark)">
+  <defs>
+    <linearGradient id="shimmerD" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clipBar1D"><rect x="24" y="65" width="368" height="8" rx="4"/></clipPath>
+    <clipPath id="clipBar2D"><rect x="24" y="106" width="340" height="8" rx="4"/></clipPath>
+    <clipPath id="clipBar3D"><rect x="24" y="147" width="332" height="8" rx="4"/></clipPath>
+  </defs>
 
-  <!-- Left Column: Core Stack Mastery -->
+  <rect x="1" y="1" width="878" height="216" rx="10" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+
+  <!-- Left Column: Stack Mastery -->
   <text x="24" y="30" fill="#58A6FF" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="13.5" font-weight="700">
     Engineering Focus &amp; Stack Proficiency
   </text>
 
   <!-- Bar 1 -->
-  <text x="24" y="58" fill="#E6EDF3" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="11.5" font-weight="600">C# / .NET 10 WPF &amp; Win32 Systems</text>
-  <text x="415" y="58" fill="#4FC3F7" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" text-anchor="end">Primary</text>
+  <text x="24" y="57" fill="#E6EDF3" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="11.5" font-weight="600">C# / .NET 10 WPF &amp; Win32 Systems</text>
+  <text x="415" y="57" fill="#4FC3F7" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" text-anchor="end">Primary</text>
   <rect x="24" y="65" width="391" height="8" rx="4" fill="#161B22"/>
-  <rect x="24" y="65" width="368" height="8" rx="4" fill="#2B88D8">
-    <animate attributeName="width" from="0" to="368" dur="1.1s" fill="freeze"/>
-  </rect>
+  <rect x="24" y="65" width="368" height="8" rx="4" fill="#2B88D8"/>
+  <g clip-path="url(#clipBar1D)">
+    <rect x="-70" y="65" width="70" height="8" fill="url(#shimmerD)">
+      <animate attributeName="x" from="-70" to="420" dur="3.1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
 
   <!-- Bar 2 -->
-  <text x="24" y="96" fill="#E6EDF3" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="11.5" font-weight="600">TypeScript / Next.js / React 19 / Bun</text>
-  <text x="415" y="96" fill="#38BDF8" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" text-anchor="end">Full-Stack</text>
-  <rect x="24" y="103" width="391" height="8" rx="4" fill="#161B22"/>
-  <rect x="24" y="103" width="340" height="8" rx="4" fill="#0EA5E9">
-    <animate attributeName="width" from="0" to="340" dur="1.3s" fill="freeze"/>
-  </rect>
+  <text x="24" y="98" fill="#E6EDF3" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="11.5" font-weight="600">TypeScript / Next.js / React 19 / Bun</text>
+  <text x="415" y="98" fill="#38BDF8" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" text-anchor="end">Full-Stack</text>
+  <rect x="24" y="106" width="391" height="8" rx="4" fill="#161B22"/>
+  <rect x="24" y="106" width="340" height="8" rx="4" fill="#0EA5E9"/>
+  <g clip-path="url(#clipBar2D)">
+    <rect x="-70" y="106" width="70" height="8" fill="url(#shimmerD)">
+      <animate attributeName="x" from="-70" to="420" dur="3.6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
 
   <!-- Bar 3 -->
-  <text x="24" y="134" fill="#E6EDF3" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="11.5" font-weight="600">AI Orchestration (MCP, ConPTY, llama.cpp)</text>
-  <text x="415" y="134" fill="#C084FC" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" text-anchor="end">Daily Flow</text>
-  <rect x="24" y="141" width="391" height="8" rx="4" fill="#161B22"/>
-  <rect x="24" y="141" width="332" height="8" rx="4" fill="#8B5CF6">
-    <animate attributeName="width" from="0" to="332" dur="1.45s" fill="freeze"/>
-  </rect>
+  <text x="24" y="139" fill="#E6EDF3" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="11.5" font-weight="600">AI Orchestration (MCP, ConPTY, llama.cpp)</text>
+  <text x="415" y="139" fill="#C084FC" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" text-anchor="end">Daily Flow</text>
+  <rect x="24" y="147" width="391" height="8" rx="4" fill="#161B22"/>
+  <rect x="24" y="147" width="332" height="8" rx="4" fill="#8B5CF6"/>
+  <g clip-path="url(#clipBar3D)">
+    <rect x="-70" y="147" width="70" height="8" fill="url(#shimmerD)">
+      <animate attributeName="x" from="-70" to="420" dur="4.1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
 
-  <!-- Bar 4 -->
-  <text x="24" y="170" fill="#8B949E" font-family="ui-monospace, Consolas, monospace" font-size="10.5">
+  <text x="24" y="182" fill="#8B949E" font-family="ui-monospace, Consolas, monospace" font-size="10.5">
     + Go &#183; Rust &#183; Python &#183; PowerShell &#183; Postgres RLS &#183; Inno Setup CI
   </text>
-
-  <!-- Divider -->
-  <line x1="448" y1="22" x2="448" y2="168" stroke="#21262D" stroke-width="1"/>
-
-  <!-- Right Column: Architectural Principles -->
-  <text x="472" y="30" fill="#10B981" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="13.5" font-weight="700">
-    Zero-Waste Engineering Standards
+  <text x="24" y="201" fill="#8B949E" font-family="ui-monospace, Consolas, monospace" font-size="9.5">
+    LIVE SYNC &#183; 2026-12-04 UTC &#183; CRYOTRAY v0.0.113
   </text>
 
-  <g transform="translate(472, 46)">
-    <rect width="186" height="54" rx="6" fill="#141A24" stroke="#1E293B"/>
-    <text x="12" y="21" fill="#4FC3F7" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">~3.4 MB Lite</text>
-    <text x="12" y="39" fill="#8B949E" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="10.5">Zero Electron / Chromium bloat</text>
+  <line x1="448" y1="22" x2="448" y2="196" stroke="#21262D" stroke-width="1"/>
+
+  <!-- Right Column: Live Telemetry + Standards -->
+  <text x="472" y="30" fill="#10B981" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="13.5" font-weight="700">
+    Live GitHub Telemetry &amp; Engineering Standards
+  </text>
+
+  <!-- Live Counters Row -->
+  <g transform="translate(472, 44)">
+    <rect width="122" height="48" rx="6" fill="#141A24" stroke="#1E293B"/>
+    <text x="12" y="18" fill="#8B949E" font-family="ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700">PUBLIC REPOS</text>
+    <text x="12" y="39" fill="#4FC3F7" font-family="ui-monospace, Consolas, monospace" font-size="16" font-weight="700">36</text>
   </g>
 
-  <g transform="translate(670, 46)">
-    <rect width="186" height="54" rx="6" fill="#141A24" stroke="#1E293B"/>
-    <text x="12" y="21" fill="#22C55E" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">Offline-First</text>
-    <text x="12" y="39" fill="#8B949E" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="10.5">Zero telemetry &#183; SHA-256 verified</text>
+  <g transform="translate(603, 44)">
+    <rect width="122" height="48" rx="6" fill="#141A24" stroke="#1E293B"/>
+    <text x="12" y="18" fill="#8B949E" font-family="ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700">TOTAL STARS</text>
+    <text x="12" y="39" fill="#F59E0B" font-family="ui-monospace, Consolas, monospace" font-size="16" font-weight="700">28</text>
   </g>
 
-  <g transform="translate(472, 112)">
-    <rect width="186" height="54" rx="6" fill="#141A24" stroke="#1E293B"/>
-    <text x="12" y="21" fill="#F59E0B" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">EN / AR (RTL)</text>
-    <text x="12" y="39" fill="#8B949E" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="10.5">Mirrored bilingual parity &amp; AA</text>
+  <g transform="translate(734, 44)">
+    <rect width="122" height="48" rx="6" fill="#141A24" stroke="#1E293B"/>
+    <text x="12" y="18" fill="#8B949E" font-family="ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700">RELEASE DLs</text>
+    <circle cx="108" cy="14" r="3" fill="#22C55E">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="12" y="39" fill="#22C55E" font-family="ui-monospace, Consolas, monospace" font-size="16" font-weight="700">306+</text>
   </g>
 
-  <g transform="translate(670, 112)">
-    <rect width="186" height="54" rx="6" fill="#141A24" stroke="#1E293B"/>
-    <text x="12" y="21" fill="#A855F7" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">Agent-Driven</text>
-    <text x="12" y="39" fill="#8B949E" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="10.5">ConPTY + MCP + CI test gates</text>
+  <!-- 2x2 Standards Grid -->
+  <g transform="translate(472, 102)">
+    <rect width="186" height="46" rx="6" fill="#141A24" stroke="#1E293B"/>
+    <text x="12" y="19" fill="#4FC3F7" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">~3.4 MB Lite</text>
+    <text x="12" y="36" fill="#8B949E" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="10">Zero Electron / Chromium bloat</text>
+  </g>
+
+  <g transform="translate(670, 102)">
+    <rect width="186" height="46" rx="6" fill="#141A24" stroke="#1E293B"/>
+    <text x="12" y="19" fill="#22C55E" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">Offline-First</text>
+    <text x="12" y="36" fill="#8B949E" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="10">Zero telemetry &#183; SHA-256 verified</text>
+  </g>
+
+  <g transform="translate(472, 156)">
+    <rect width="186" height="46" rx="6" fill="#141A24" stroke="#1E293B"/>
+    <text x="12" y="19" fill="#F59E0B" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">EN / AR (RTL)</text>
+    <text x="12" y="36" fill="#8B949E" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="10">Mirrored bilingual parity &amp; AA</text>
+  </g>
+
+  <g transform="translate(670, 156)">
+    <rect width="186" height="46" rx="6" fill="#141A24" stroke="#1E293B"/>
+    <text x="12" y="19" fill="#A855F7" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">Agent-Driven</text>
+    <text x="12" y="36" fill="#8B949E" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="10">ConPTY + MCP + CI test gates</text>
   </g>
 </svg>

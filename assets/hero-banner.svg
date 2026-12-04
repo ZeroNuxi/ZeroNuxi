@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 210" width="880" height="210" role="img" aria-label="ZeroNuxi - ZerroDevs Systems Engineer Banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 220" width="880" height="220" role="img" aria-label="ZeroNuxi - ZerroDevs Systems Engineer Banner">
   <defs>
     <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0B0F17"/>
+      <stop offset="0%" stop-color="#090D16"/>
       <stop offset="55%" stop-color="#111827"/>
-      <stop offset="100%" stop-color="#0A1320"/>
+      <stop offset="100%" stop-color="#08121E"/>
     </linearGradient>
     <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#2B88D8" stop-opacity="0"/>
@@ -12,45 +12,65 @@
     </linearGradient>
     <linearGradient id="waveGrad1" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#2B88D8" stop-opacity="0.1"/>
-      <stop offset="50%" stop-color="#4FC3F7" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#4FC3F7" stop-opacity="0.7"/>
       <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.15"/>
     </linearGradient>
+    <linearGradient id="sweepGrad" x1="0.5" y1="0" x2="1" y2="0.5">
+      <stop offset="0%" stop-color="#4FC3F7" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#4FC3F7" stop-opacity="0"/>
+    </linearGradient>
     <pattern id="gridPat" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1E293B" stroke-width="0.7" opacity="0.55"/>
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1E293B" stroke-width="0.7" opacity="0.5"/>
     </pattern>
     <clipPath id="cardClip">
-      <rect x="2" y="2" width="876" height="206" rx="12"/>
+      <rect x="2" y="2" width="876" height="216" rx="12"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#cardClip)">
-    <rect x="2" y="2" width="876" height="206" rx="12" fill="url(#bgGrad)"/>
-    <rect x="2" y="2" width="876" height="206" fill="url(#gridPat)"/>
+    <rect x="2" y="2" width="876" height="216" rx="12" fill="url(#bgGrad)"/>
+    <rect x="2" y="2" width="876" height="216" fill="url(#gridPat)"/>
 
     <!-- Ambient Animated Telemetry Waveforms -->
-    <path d="M0,158 Q110,120 220,152 T440,145 T660,156 T880,140" fill="none" stroke="url(#waveGrad1)" stroke-width="2">
+    <path d="M0,168 Q110,130 220,162 T440,155 T660,166 T880,150" fill="none" stroke="url(#waveGrad1)" stroke-width="2">
       <animate attributeName="d" dur="6s" repeatCount="indefinite"
-        values="M0,158 Q110,120 220,152 T440,145 T660,156 T880,140;
-                M0,145 Q110,175 220,140 T440,162 T660,136 T880,155;
-                M0,158 Q110,120 220,152 T440,145 T660,156 T880,140"/>
+        values="M0,168 Q110,130 220,162 T440,155 T660,166 T880,150;
+                M0,155 Q110,185 220,150 T440,172 T660,146 T880,165;
+                M0,168 Q110,130 220,162 T440,155 T660,166 T880,150"/>
     </path>
-    <path d="M0,172 Q140,192 280,166 T560,178 T880,164" fill="none" stroke="#2B88D8" stroke-opacity="0.32" stroke-width="1.4">
+    <path d="M0,184 Q140,204 280,176 T560,188 T880,174" fill="none" stroke="#2B88D8" stroke-opacity="0.32" stroke-width="1.4">
       <animate attributeName="d" dur="8s" repeatCount="indefinite"
-        values="M0,172 Q140,192 280,166 T560,178 T880,164;
-                M0,164 Q140,144 280,176 T560,154 T880,174;
-                M0,172 Q140,192 280,166 T560,178 T880,164"/>
+        values="M0,184 Q140,204 280,176 T560,188 T880,174;
+                M0,174 Q140,154 280,186 T560,164 T880,184;
+                M0,184 Q140,204 280,176 T560,188 T880,174"/>
     </path>
 
-    <!-- Animated Cryo Emblem (Left) -->
-    <g transform="translate(82, 102)">
-      <circle r="44" fill="#0F172A" stroke="#1E3A5F" stroke-width="1.5"/>
-      <circle r="38" fill="none" stroke="#4FC3F7" stroke-width="1.5" stroke-dasharray="14 8 4 8" opacity="0.8">
+    <!-- Floating Ambient Signal Particles -->
+    <circle cx="240" cy="36" r="1.8" fill="#4FC3F7" opacity="0.4">
+      <animate attributeName="cy" values="36;24;36" dur="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.75;0.2" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="520" cy="196" r="1.6" fill="#10B981" opacity="0.4">
+      <animate attributeName="cy" values="196;184;196" dur="5.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15;0.7;0.15" dur="5.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="640" cy="30" r="1.5" fill="#8B5CF6" opacity="0.4">
+      <animate attributeName="cy" values="30;40;30" dur="3.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.7;0.2" dur="3.8s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Animated Cryo Radar Emblem (Left) -->
+    <g transform="translate(80, 108)">
+      <circle r="46" fill="#0F172A" stroke="#1E3A5F" stroke-width="1.5"/>
+      <path d="M0,0 L0,-38 A38,38 0 0,1 32,-20 Z" fill="url(#sweepGrad)">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="5s" repeatCount="indefinite"/>
+      </path>
+      <circle r="39" fill="none" stroke="#4FC3F7" stroke-width="1.5" stroke-dasharray="14 8 4 8" opacity="0.8">
         <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
       </circle>
       <circle r="29" fill="none" stroke="#2B88D8" stroke-width="1" stroke-dasharray="6 10" opacity="0.65">
         <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="12s" repeatCount="indefinite"/>
       </circle>
-      <!-- Cryo Hexagon Core -->
       <polygon points="0,-18 16,-9 16,9 0,18 -16,9 -16,-9" fill="#162844" stroke="#4FC3F7" stroke-width="2">
         <animate attributeName="opacity" values="0.78;1;0.78" dur="3s" repeatCount="indefinite"/>
       </polygon>
@@ -60,35 +80,76 @@
     </g>
 
     <!-- Main Identity Typography -->
-    <text x="150" y="72" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="0.5">
+    <text x="148" y="72" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="0.5">
       ZeroNuxi
     </text>
-    <rect x="336" y="47" width="112" height="24" rx="12" fill="#172554" stroke="#2B88D8" stroke-width="1"/>
-    <circle cx="352" cy="59" r="3.5" fill="#22C55E">
+
+    <!-- Org Status Pill -->
+    <rect x="334" y="47" width="114" height="24" rx="12" fill="#172554" stroke="#2B88D8" stroke-width="1"/>
+    <circle cx="350" cy="59" r="3.5" fill="#22C55E">
       <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
     </circle>
-    <text x="363" y="63" fill="#93C5FD" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="11.5" font-weight="700">
+    <text x="361" y="63" fill="#93C5FD" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="11.5" font-weight="700">
       ZerroDevs
     </text>
 
-    <text x="150" y="102" fill="#CBD5E1" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500">
-      Systems Engineer &#183; Native Windows Architect &#183; Local AI &amp; Full-Stack Builder
+    <!-- Engineering Subtitle -->
+    <text x="148" y="102" fill="#CBD5E1" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="500">
+      Systems Engineer &#183; Native Windows Architect &#183; Local AI &amp; Full-Stack
     </text>
 
-    <!-- Animated Command Prompt Strip -->
-    <rect x="150" y="119" width="680" height="30" rx="6" fill="#090D16" stroke="#1E293B" stroke-width="1"/>
-    <text x="164" y="138" fill="#4FC3F7" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">&gt;</text>
-    <text x="178" y="138" fill="#94A3B8" font-family="ui-monospace, Consolas, monospace" font-size="12">
-      C# .NET 10 WPF &#183; Win32 P/Invoke &#183; TypeScript / Next.js &#183; Go &#183; MCP Agents
+    <!-- Cycling CLI Command Ticker -->
+    <rect x="148" y="120" width="504" height="32" rx="6" fill="#090D16" stroke="#1E293B" stroke-width="1"/>
+    <text x="162" y="140" fill="#4FC3F7" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">&gt;</text>
+
+    <text x="176" y="140" fill="#94A3B8" font-family="ui-monospace, Consolas, monospace" font-size="11.5" opacity="1">
+      cryo-suite --profile=native --ram=3.4MB --telemetry=off
+      <animate attributeName="opacity" values="1;1;0;0;0;1" keyTimes="0;0.30;0.33;0.97;0.99;1" dur="9s" repeatCount="indefinite"/>
     </text>
-    <rect x="752" y="127" width="8" height="14" rx="1" fill="#4FC3F7">
-      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+    <text x="176" y="140" fill="#A78BFA" font-family="ui-monospace, Consolas, monospace" font-size="11.5" opacity="0">
+      agentshub --pty=conpty --mcp=connected --bun=sidecar
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.32;0.35;0.64;0.67;1" dur="9s" repeatCount="indefinite"/>
+    </text>
+    <text x="176" y="140" fill="#34D399" font-family="ui-monospace, Consolas, monospace" font-size="11.5" opacity="0">
+      cryonet --qos=dscp --windivert=ready --killswitch=armed
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.65;0.68;0.97;0.99;1" dur="9s" repeatCount="indefinite"/>
+    </text>
+
+    <rect x="633" y="129" width="7" height="14" rx="1" fill="#4FC3F7">
+      <animate attributeName="opacity" values="1;0;1" dur="0.95s" repeatCount="indefinite"/>
     </rect>
+
+    <!-- Right-Side Live System HUD -->
+    <g transform="translate(670, 44)">
+      <rect width="186" height="114" rx="8" fill="#0B111E" stroke="#1E3A5F" stroke-width="1"/>
+      <text x="12" y="20" fill="#64748B" font-family="ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.8">SYSTEM HUD</text>
+      <circle cx="169" cy="16" r="3.5" fill="#10B981">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <line x1="12" y1="27" x2="174" y2="27" stroke="#1E293B" stroke-width="1"/>
+
+      <text x="12" y="46" fill="#94A3B8" font-family="ui-monospace, Consolas, monospace" font-size="10.5">RUNTIME</text>
+      <text x="174" y="46" fill="#4FC3F7" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700" text-anchor="end">.NET 10 / Win32</text>
+
+      <text x="12" y="66" fill="#94A3B8" font-family="ui-monospace, Consolas, monospace" font-size="10.5">FOOTPRINT</text>
+      <text x="174" y="66" fill="#22C55E" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700" text-anchor="end">~3.4 MB Lite</text>
+
+      <text x="12" y="86" fill="#94A3B8" font-family="ui-monospace, Consolas, monospace" font-size="10.5">TELEMETRY</text>
+      <text x="174" y="86" fill="#38BDF8" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700" text-anchor="end">0 Bytes Out</text>
+
+      <text x="12" y="105" fill="#94A3B8" font-family="ui-monospace, Consolas, monospace" font-size="10.5">PARITY</text>
+      <text x="174" y="105" fill="#FBBF24" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700" text-anchor="end">EN / AR (RTL)</text>
+    </g>
+
+    <!-- Bottom Micro Capabilities Footer -->
+    <text x="148" y="180" fill="#64748B" font-family="ui-monospace, Consolas, monospace" font-size="10.5">
+      C# WPF &#183; TypeScript / Next.js &#183; Go &#183; Rust &#183; Python &#183; ConPTY &amp; MCP Agents
+    </text>
 
     <!-- Top Scanning Accent Line -->
-    <rect x="-220" y="2" width="220" height="2.2" fill="url(#accentLine)">
-      <animate attributeName="x" from="-220" to="880" dur="4s" repeatCount="indefinite"/>
+    <rect x="-240" y="2" width="240" height="2.4" fill="url(#accentLine)">
+      <animate attributeName="x" from="-240" to="880" dur="3.6s" repeatCount="indefinite"/>
     </rect>
   </g>
-  <rect x="2" y="2" width="876" height="206" rx="12" fill="none" stroke="#1E3A5F" stroke-width="1.2"/>
+  <rect x="2" y="2" width="876" height="216" rx="12" fill="none" stroke="#1E3A5F" stroke-width="1.2"/>
 </svg>

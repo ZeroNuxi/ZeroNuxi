@@ -1,0 +1,44 @@
+name: Sync Live GitHub Telemetry
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate live telemetry SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/update_metrics.py
+
+      - name: Commit updated SVGs if changed
+        run: |
+          if git diff --quiet assets/; then
+            echo "No telemetry changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats-dashboard.svg assets/stats-dashboard-light.svg
+          git commit -m "chore: sync live GitHub metrics SVGs"
+          NEW_SHA=$(git rev-parse --short HEAD)
+          python -c "import re, pathlib; p = pathlib.Path('README.md'); s = p.read_text(encoding='utf-8'); s = re.sub(r'/ZeroNuxi/ZeroNuxi/[0-9a-f]{7,40}/assets/stats-dashboard', f'/ZeroNuxi/ZeroNuxi/${NEW_SHA}/assets/stats-dashboard', s); p.write_text(s, encoding='utf-8', newline='\n')"
+          if ! git diff --quiet README.md; then
+            git add README.md
+            git commit -m "chore: bump stats-dashboard asset rev"
+          fi
+          git push
