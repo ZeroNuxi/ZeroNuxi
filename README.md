@@ -127,8 +127,12 @@ I focus on shipping fast, maintainable software with small memory and disk footp
 
 <div align="center">
 
-[![ZeroNuxi GitHub Stats](https://github-readme-stats.vercel.app/api?username=ZeroNuxi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=141414&title_color=2B88D8&icon_color=4FC3F7)](https://github.com/ZeroNuxi)
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ZeroNuxi&layout=compact&theme=tokyonight&hide_border=true&bg_color=141414&title_color=2B88D8)](https://github.com/ZeroNuxi)
+<p>
+  <a href="https://github.com/ZeroNuxi?tab=followers"><img src="https://img.shields.io/github/followers/ZeroNuxi?label=Followers&style=for-the-badge&logo=github&color=2B88D8" alt="ZeroNuxi Followers"/></a>
+  <a href="https://github.com/ZerroDevs"><img src="https://img.shields.io/badge/ZerroDevs-Explore%20Suite-10B981?style=for-the-badge&logo=windows&logoColor=white" alt="ZerroDevs"/></a>
+  <a href="https://github.com/ZerroDevs/CryoTray/releases/latest"><img src="https://img.shields.io/github/v/release/ZerroDevs/CryoTray?label=CryoTray&style=for-the-badge&color=0EA5E9" alt="CryoTray Latest"/></a>
+  <a href="https://github.com/ZerroDevs/CryoUtils/releases/latest"><img src="https://img.shields.io/github/v/release/ZerroDevs/CryoUtils?label=CryoUtils&style=for-the-badge&color=8B5CF6" alt="CryoUtils Latest"/></a>
+</p>
 
 **Built under [ZerroDevs](https://github.com/ZerroDevs) &middot; Open to native Windows tooling, local AI systems &amp; full-stack engineering.**
 
