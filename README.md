@@ -114,9 +114,9 @@ Beyond public releases, I architect and deliver private production systems in:
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZeroNuxi/ZeroNuxi/6e60d68/assets/stats-dashboard.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZeroNuxi/ZeroNuxi/6e60d68/assets/stats-dashboard-light.svg"/>
-    <img src="https://raw.githubusercontent.com/ZeroNuxi/ZeroNuxi/6e60d68/assets/stats-dashboard.svg" alt="ZeroNuxi Engineering Proficiency & Live GitHub Telemetry" width="100%"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZeroNuxi/ZeroNuxi/0b7cdc1/assets/stats-dashboard.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZeroNuxi/ZeroNuxi/0b7cdc1/assets/stats-dashboard-light.svg"/>
+    <img src="https://raw.githubusercontent.com/ZeroNuxi/ZeroNuxi/0b7cdc1/assets/stats-dashboard.svg" alt="ZeroNuxi Engineering Proficiency & Live GitHub Telemetry" width="100%"/>
   </picture>
 </div>
 
