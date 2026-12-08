@@ -54,7 +54,7 @@
     + Go &#183; Rust &#183; Python &#183; PowerShell &#183; Postgres RLS &#183; Inno Setup CI
   </text>
   <text x="24" y="201" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="9.5">
-    LIVE SYNC &#183; 2026-12-07 UTC &#183; CRYOTRAY v0.0.113
+    LIVE SYNC &#183; 2026-12-08 UTC &#183; CRYOTRAY v0.0.113
   </text>
 
   <line x1="448" y1="22" x2="448" y2="196" stroke="#CBD5E1" stroke-width="1"/>
@@ -68,7 +68,7 @@
   <g transform="translate(472, 44)">
     <rect width="122" height="48" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
     <text x="12" y="18" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700">PUBLIC REPOS</text>
-    <text x="12" y="39" fill="#0284C7" font-family="ui-monospace, Consolas, monospace" font-size="16" font-weight="700">38</text>
+    <text x="12" y="39" fill="#0284C7" font-family="ui-monospace, Consolas, monospace" font-size="16" font-weight="700">39</text>
   </g>
 
   <g transform="translate(603, 44)">
@@ -83,7 +83,7 @@
     <circle cx="108" cy="14" r="3" fill="#16A34A">
       <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
     </circle>
-    <text x="12" y="39" fill="#16A34A" font-family="ui-monospace, Consolas, monospace" font-size="16" font-weight="700">386+</text>
+    <text x="12" y="39" fill="#16A34A" font-family="ui-monospace, Consolas, monospace" font-size="16" font-weight="700">391+</text>
   </g>
 
   <!-- 2x2 Standards Grid -->
