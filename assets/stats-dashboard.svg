@@ -54,7 +54,7 @@
     + Go &#183; Rust &#183; Python &#183; PowerShell &#183; Postgres RLS &#183; Inno Setup CI
   </text>
   <text x="24" y="201" fill="#8B949E" font-family="ui-monospace, Consolas, monospace" font-size="9.5">
-    LIVE SYNC &#183; 2026-12-08 UTC &#183; CRYOTRAY v0.0.113
+    LIVE SYNC &#183; 2026-12-09 UTC &#183; CRYOTRAY v0.0.113
   </text>
 
   <line x1="448" y1="22" x2="448" y2="196" stroke="#21262D" stroke-width="1"/>
@@ -68,13 +68,13 @@
   <g transform="translate(472, 44)">
     <rect width="122" height="48" rx="6" fill="#141A24" stroke="#1E293B"/>
     <text x="12" y="18" fill="#8B949E" font-family="ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700">PUBLIC REPOS</text>
-    <text x="12" y="39" fill="#4FC3F7" font-family="ui-monospace, Consolas, monospace" font-size="16" font-weight="700">39</text>
+    <text x="12" y="39" fill="#4FC3F7" font-family="ui-monospace, Consolas, monospace" font-size="16" font-weight="700">40</text>
   </g>
 
   <g transform="translate(603, 44)">
     <rect width="122" height="48" rx="6" fill="#141A24" stroke="#1E293B"/>
     <text x="12" y="18" fill="#8B949E" font-family="ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700">TOTAL STARS</text>
-    <text x="12" y="39" fill="#F59E0B" font-family="ui-monospace, Consolas, monospace" font-size="16" font-weight="700">28</text>
+    <text x="12" y="39" fill="#F59E0B" font-family="ui-monospace, Consolas, monospace" font-size="16" font-weight="700">35</text>
   </g>
 
   <g transform="translate(734, 44)">
